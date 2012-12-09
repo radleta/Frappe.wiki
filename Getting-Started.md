@@ -16,7 +16,7 @@ The bundling currently supports:
 You will need the following NuGet packages installed:
 
 * Frappe.MSBuild
-* Frappe.Mvc
+* Frappe.Mvc4
 
 # Step 3: Define a Bundle
 
@@ -29,15 +29,13 @@ You will need the following NuGet packages installed:
 
 ## Steps:
 
-1. Create a bundle by creating an file called **Example.css.bundle**
+1. Create a bundle by creating an file called **Example.css.bundle** within the **App_Bundles** folder
 2. Add the xml contents 
 
 `
-<?xml version="1.0" encoding="utf-8" ?>
-<Bundle>
-  <Include File="..\Content\Site.css" />
-</Bundle>
+    <?xml version="1.0" encoding="utf-8" ?>
+    <Bundle>
+      <Include File="..\Content\Site.css" />
+    </Bundle>
 `
-
-
 
