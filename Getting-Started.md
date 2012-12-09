@@ -15,8 +15,11 @@ The bundling currently supports:
 
 You will need the following NuGet packages installed:
 
-* Frappe.MSBuild
-* Frappe.Mvc4
+`
+    Install-Package Frappe.Mvc4
+`
+
+This will automatically add **Frappe.MSBuild** as well.
 
 # Step 3: Define a Bundle
 
