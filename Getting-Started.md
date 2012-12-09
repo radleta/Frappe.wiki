@@ -32,13 +32,28 @@ This will automatically add **Frappe.MSBuild** as well.
 
 ## Steps:
 
-1. Create a bundle by creating an file called **Example.css.bundle** within the **App_Bundles** folder
+1. Create a bundle by creating an file called **Site.css.bundle** within the **App_Bundles** folder
 2. Add the xml contents 
 
-`
+```xml
     <?xml version="1.0" encoding="utf-8" ?>
     <Bundle>
       <Include File="..\Content\Site.css" />
     </Bundle>
+```
+
+3. Add the bundle to your '.cshtml'
+
+`    
+    @Html.CssBundle("~/App_Bundles/Site.css.bundle")
 `
 
+4. Compile and run your app. You should now see the link element emitted to your page pointing at the Site.css file.
+5. Turn on bundling by editing your Web.config file. See example below.
+
+```xml
+    <setting name="BundleOutput" serializeAs="String">
+        <value>True</value>
+    </setting>
+```
+6. Now compile and run your app. You should now see the link element emitted to your page pointing at the compiled bundle (e.g. **/App_Bundle/Site.min.css**.)
