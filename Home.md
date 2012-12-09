@@ -1,4 +1,4 @@
 Frappe is a compile time JavaScript, Css, and Less bundler designed specific for high volume, high performance ASP.NET MVC sites.
 
 * [Overview](Overview)
-* [Getting Started](Getting Started)
+* [Getting Started](Getting-Started)
