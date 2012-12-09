@@ -2,7 +2,7 @@
 
 The project is currently starting a very narrow scope on it's intended audience. It's focused to get a working product live and stable as soon as possible for this niche. The below are the supported technologies:
 
-* .NET Framework 4.5
+* .NET Framework 4.0
 * ASP.NET MVC 4
 
 The bundling currently supports:
