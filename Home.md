@@ -2,3 +2,4 @@ Frappe is a compile time JavaScript, Css, and Less bundler designed specific for
 
 * [Overview](wiki/Overview)
 * [Getting Started](wiki/Getting-Started)
+* [Release Notes](wiki/Release-Notes)
