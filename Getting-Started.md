@@ -41,8 +41,13 @@ This will automatically add **Frappe.MSBuild** as well.
     </Bundle>
 ```
 1. Add the bundle to your **.cshtml**
+  1. For CSS bundle:
 ```c#
     @Html.CssBundle("~/App_Bundles/Site.css.bundle")
+```
+  1. For JavaScript bundle:
+```c#
+    @Html.JavaScriptBundle("~/App_Bundles/Site.js.bundle")
 ```
   1. **Note:** The **Frappe.Mvc** namespace must be in your using for your view (e.g. [example](http://stackoverflow.com/a/6023576/437934).)
 1. Compile and run your app. You should now see the link element emitted to your page pointing at the Site.css file.
