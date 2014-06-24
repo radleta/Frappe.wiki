@@ -6,3 +6,4 @@
 * [v1.3.2](v1.3.2-Release-Notes)
 * [v1.3.3](v1.3.3-Release-Notes)
 * [v1.3.4](v1.3.4-Release-Notes)
+* [v1.4.0](v1.4.0-Release-Notes)
