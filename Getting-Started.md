@@ -17,7 +17,7 @@ You will need the following NuGet packages installed:
 ```powershell
     Install-Package Frappe.Mvc4
 ```
-This will automatically add **Frappe.MSBuild** as well.
+This will automatically add **Frappe.MSBuild**, **Frappe.Sprites**, **Frappe** as well.
 
 # Step 3: Define a Bundle
 
