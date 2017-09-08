@@ -51,6 +51,7 @@ This will automatically add **Frappe.MSBuild**, **Frappe.Sprites**, **Frappe** a
 1. Compile and run your app. You should now see the link element emitted to your page pointing at the Site.css file.
 1. Turn on bundling by editing your Web.config file. See example below.
 ```xml
+<configuration>
   <configSections>
     <sectionGroup name="applicationSettings" type="System.Configuration.ApplicationSettingsGroup, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
       <section name="Frappe.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
@@ -81,5 +82,6 @@ This will automatically add **Frappe.MSBuild**, **Frappe.Sprites**, **Frappe** a
       </setting>
     </Frappe.Settings>
   </applicationSettings>
+</configuration>
 ```
 1. Now compile and run your app. You should now see the link element emitted to your page pointing at the compiled bundle (e.g. **/App_Bundle/Site.min.css**.)
