@@ -116,7 +116,7 @@ This will automatically add **Frappe.MSBuild**, **Frappe.Sprites**, **Frappe** a
   <TileInYAxis>false</TileInYAxis>
 </ImageOptimizationSettings>
 ```
-1. Add to the <head> of your page the below snippet to include the generated sprite css stylesheet.
+1. Add to the `<head>` of your page the below snippet to include the generated sprite css stylesheet.
 ```c#
     @Frappe.Mvc.Sprite.ImportStylesheet("~/App_Sprites/Example2WithSettings")
 ```
