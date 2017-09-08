@@ -53,23 +53,22 @@ This will automatically add **Frappe.MSBuild**, **Frappe.Sprites**, **Frappe** a
 ```xml
   <configSections>
     <sectionGroup name="applicationSettings" type="System.Configuration.ApplicationSettingsGroup, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-      <section name="Frappe.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" xdt:Transform="Insert" />
+      <section name="Frappe.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
     </sectionGroup>
   </configSections>
-  ...
   <applicationSettings>
-    <Frappe.Settings xdt:Transform="Insert">
+    <Frappe.Settings>
       <setting name="BundleOutput" serializeAs="String">
-        <value>False</value>
+        <value>True</value>
       </setting>
       <setting name="CdnHostName" serializeAs="String">
-        <value />
+        <value>www.mycdnnamegoeshere.com</value>
       </setting>
       <setting name="AbsolutePath" serializeAs="String">
         <value>False</value>
       </setting>
       <setting name="ProtocolRelativeUrl" serializeAs="String">
-        <value>False</value>
+        <value>True</value>
       </setting>
       <setting name="ForceSecureUrl" serializeAs="String">
         <value>False</value>
